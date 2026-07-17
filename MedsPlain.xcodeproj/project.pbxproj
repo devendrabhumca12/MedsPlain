@@ -1,0 +1,197 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		M000000002 /* MedsPlainApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000001 /* MedsPlainApp.swift */; };
+		M000000004 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000003 /* AppEnvironment.swift */; };
+		M000000006 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000005 /* AppRouter.swift */; };
+		M000000008 /* AnalysisConfidence.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000007 /* AnalysisConfidence.swift */; };
+		M000000010 /* MedicationAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000009 /* MedicationAnalysis.swift */; };
+		M000000012 /* SavedMedicationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000011 /* SavedMedicationCard.swift */; };
+		M000000014 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000013 /* AppSettings.swift */; };
+		M000000016 /* MedicationAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000015 /* MedicationAIService.swift */; };
+		M000000018 /* FoundationModelsMedicationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000017 /* FoundationModelsMedicationService.swift */; };
+		M000000020 /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000019 /* PromptBuilder.swift */; };
+		M000000022 /* ModelAvailabilityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000021 /* ModelAvailabilityService.swift */; };
+		M000000024 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000023 /* OCRService.swift */; };
+		M000000026 /* VisionOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000025 /* VisionOCRService.swift */; };
+		M000000028 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000027 /* StorageService.swift */; };
+		M000000030 /* SwiftDataStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000029 /* SwiftDataStorageService.swift */; };
+		M000000032 /* UserDefaultsSettingsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000031 /* UserDefaultsSettingsService.swift */; };
+		M000000034 /* ImagePreprocessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000033 /* ImagePreprocessor.swift */; };
+		M000000036 /* ImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000035 /* ImageStore.swift */; };
+		M000000038 /* ScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000037 /* ScanViewModel.swift */; };
+		M000000040 /* OCRReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000039 /* OCRReviewViewModel.swift */; };
+		M000000042 /* AnalysisViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000041 /* AnalysisViewModel.swift */; };
+		M000000044 /* ResultViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000043 /* ResultViewModel.swift */; };
+		M000000046 /* SavedCardsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000045 /* SavedCardsViewModel.swift */; };
+		M000000048 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000047 /* SettingsViewModel.swift */; };
+		M000000050 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000049 /* RootView.swift */; };
+		M000000052 /* PrivacyIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000051 /* PrivacyIntroView.swift */; };
+		M000000151 /* TutorialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000150 /* TutorialView.swift */; };
+		M000000054 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000053 /* CameraPicker.swift */; };
+		M000000056 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000055 /* ScanView.swift */; };
+		M000000058 /* OCRReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000057 /* OCRReviewView.swift */; };
+		M000000060 /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000059 /* AnalysisView.swift */; };
+		M000000062 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000061 /* ResultView.swift */; };
+		M000000064 /* InstructionCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000063 /* InstructionCardView.swift */; };
+		M000000066 /* ConfidenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000065 /* ConfidenceView.swift */; };
+		M000000068 /* SavedCardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000067 /* SavedCardsView.swift */; };
+		M000000070 /* SavedCardRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000069 /* SavedCardRow.swift */; };
+		M000000072 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000071 /* SettingsView.swift */; };
+		M000000074 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000073 /* ShareSheet.swift */; };
+		M000000076 /* MPButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000075 /* MPButtonStyle.swift */; };
+		M000000078 /* MPCardStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000077 /* MPCardStyle.swift */; };
+		M000000080 /* MPTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000079 /* MPTypography.swift */; };
+		M000000082 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000081 /* Haptics.swift */; };
+		M000000084 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000083 /* Logger.swift */; };
+		M000000086 /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000085 /* DateFormatting.swift */; };
+		M000000088 /* ErrorState.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000087 /* ErrorState.swift */; };
+		M000000090 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000089 /* SampleData.swift */; };
+		M000000092 /* PromptBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000091 /* PromptBuilderTests.swift */; };
+		M000000094 /* MedicationAnalysisTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000093 /* MedicationAnalysisTests.swift */; };
+		M000000096 /* AnalysisViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000095 /* AnalysisViewModelTests.swift */; };
+		M000000098 /* SettingsServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = M000000097 /* SettingsServiceTests.swift */; };
+		M000000100 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = M000000099 /* Assets.xcassets */; };
+		M000000102 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = M000000101 /* PrivacyInfo.xcprivacy */; };
+		M000000104 /* FoundationModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = M000000103 /* FoundationModels.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		M000000146 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = M000000107; proxyType = 1; remoteGlobalIDString = M000000131; remoteInfo = MedsPlain; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		M000000001 /* MedsPlainApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedsPlainApp.swift; sourceTree = "<group>"; };
+		M000000003 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		M000000005 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		M000000007 /* AnalysisConfidence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisConfidence.swift; sourceTree = "<group>"; };
+		M000000009 /* MedicationAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationAnalysis.swift; sourceTree = "<group>"; };
+		M000000011 /* SavedMedicationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedMedicationCard.swift; sourceTree = "<group>"; };
+		M000000013 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		M000000015 /* MedicationAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationAIService.swift; sourceTree = "<group>"; };
+		M000000017 /* FoundationModelsMedicationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoundationModelsMedicationService.swift; sourceTree = "<group>"; };
+		M000000019 /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+		M000000021 /* ModelAvailabilityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelAvailabilityService.swift; sourceTree = "<group>"; };
+		M000000023 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		M000000025 /* VisionOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionOCRService.swift; sourceTree = "<group>"; };
+		M000000027 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		M000000029 /* SwiftDataStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataStorageService.swift; sourceTree = "<group>"; };
+		M000000031 /* UserDefaultsSettingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsSettingsService.swift; sourceTree = "<group>"; };
+		M000000033 /* ImagePreprocessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePreprocessor.swift; sourceTree = "<group>"; };
+		M000000035 /* ImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStore.swift; sourceTree = "<group>"; };
+		M000000037 /* ScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanViewModel.swift; sourceTree = "<group>"; };
+		M000000039 /* OCRReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRReviewViewModel.swift; sourceTree = "<group>"; };
+		M000000041 /* AnalysisViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisViewModel.swift; sourceTree = "<group>"; };
+		M000000043 /* ResultViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultViewModel.swift; sourceTree = "<group>"; };
+		M000000045 /* SavedCardsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedCardsViewModel.swift; sourceTree = "<group>"; };
+		M000000047 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		M000000049 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		M000000051 /* PrivacyIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyIntroView.swift; sourceTree = "<group>"; };
+		M000000150 /* TutorialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialView.swift; sourceTree = "<group>"; };
+		M000000053 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		M000000055 /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		M000000057 /* OCRReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRReviewView.swift; sourceTree = "<group>"; };
+		M000000059 /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		M000000061 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		M000000063 /* InstructionCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionCardView.swift; sourceTree = "<group>"; };
+		M000000065 /* ConfidenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfidenceView.swift; sourceTree = "<group>"; };
+		M000000067 /* SavedCardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedCardsView.swift; sourceTree = "<group>"; };
+		M000000069 /* SavedCardRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedCardRow.swift; sourceTree = "<group>"; };
+		M000000071 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		M000000073 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		M000000075 /* MPButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MPButtonStyle.swift; sourceTree = "<group>"; };
+		M000000077 /* MPCardStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MPCardStyle.swift; sourceTree = "<group>"; };
+		M000000079 /* MPTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MPTypography.swift; sourceTree = "<group>"; };
+		M000000081 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		M000000083 /* Logger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logger.swift; sourceTree = "<group>"; };
+		M000000085 /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		M000000087 /* ErrorState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorState.swift; sourceTree = "<group>"; };
+		M000000089 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		M000000091 /* PromptBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilderTests.swift; sourceTree = "<group>"; };
+		M000000093 /* MedicationAnalysisTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationAnalysisTests.swift; sourceTree = "<group>"; };
+		M000000095 /* AnalysisViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisViewModelTests.swift; sourceTree = "<group>"; };
+		M000000097 /* SettingsServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsServiceTests.swift; sourceTree = "<group>"; };
+		M000000099 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		M000000101 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		M000000103 /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = System/Library/Frameworks/FoundationModels.framework; sourceTree = SDKROOT; };
+		M000000105 /* MedsPlain.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MedsPlain.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		M000000106 /* MedsPlainTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MedsPlainTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		M000000136 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (M000000104 /* FoundationModels.framework in Frameworks */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		M000000115 /* AI */ = {isa = PBXGroup; children = (M000000015 /* MedicationAIService.swift */, M000000017 /* FoundationModelsMedicationService.swift */, M000000019 /* PromptBuilder.swift */, M000000021 /* ModelAvailabilityService.swift */); path = AI; sourceTree = "<group>"; };
+		M000000116 /* OCR */ = {isa = PBXGroup; children = (M000000023 /* OCRService.swift */, M000000025 /* VisionOCRService.swift */); path = OCR; sourceTree = "<group>"; };
+		M000000117 /* Storage */ = {isa = PBXGroup; children = (M000000027 /* StorageService.swift */, M000000029 /* SwiftDataStorageService.swift */); path = Storage; sourceTree = "<group>"; };
+		M000000118 /* Settings */ = {isa = PBXGroup; children = (M000000031 /* UserDefaultsSettingsService.swift */); path = Settings; sourceTree = "<group>"; };
+		M000000119 /* Imaging */ = {isa = PBXGroup; children = (M000000033 /* ImagePreprocessor.swift */, M000000035 /* ImageStore.swift */); path = Imaging; sourceTree = "<group>"; };
+		M000000114 /* Services */ = {isa = PBXGroup; children = (M000000115, M000000116, M000000117, M000000118, M000000119); path = Services; sourceTree = "<group>"; };
+		M000000113 /* Models */ = {isa = PBXGroup; children = (M000000007 /* AnalysisConfidence.swift */, M000000009 /* MedicationAnalysis.swift */, M000000011 /* SavedMedicationCard.swift */, M000000013 /* AppSettings.swift */); path = Models; sourceTree = "<group>"; };
+		M000000120 /* ViewModels */ = {isa = PBXGroup; children = (M000000037 /* ScanViewModel.swift */, M000000039 /* OCRReviewViewModel.swift */, M000000041 /* AnalysisViewModel.swift */, M000000043 /* ResultViewModel.swift */, M000000045 /* SavedCardsViewModel.swift */, M000000047 /* SettingsViewModel.swift */); path = ViewModels; sourceTree = "<group>"; };
+		M000000122 /* Onboarding */ = {isa = PBXGroup; children = (M000000051 /* PrivacyIntroView.swift */, M000000150 /* TutorialView.swift */); path = Onboarding; sourceTree = "<group>"; };
+		M000000123 /* Scan */ = {isa = PBXGroup; children = (M000000053 /* CameraPicker.swift */, M000000055 /* ScanView.swift */); path = Scan; sourceTree = "<group>"; };
+		M000000124 /* Review */ = {isa = PBXGroup; children = (M000000057 /* OCRReviewView.swift */); path = Review; sourceTree = "<group>"; };
+		M000000125 /* Analysis */ = {isa = PBXGroup; children = (M000000059 /* AnalysisView.swift */); path = Analysis; sourceTree = "<group>"; };
+		M000000126 /* Result */ = {isa = PBXGroup; children = (M000000061 /* ResultView.swift */, M000000063 /* InstructionCardView.swift */, M000000065 /* ConfidenceView.swift */); path = Result; sourceTree = "<group>"; };
+		M000000127 /* Saved */ = {isa = PBXGroup; children = (M000000067 /* SavedCardsView.swift */, M000000069 /* SavedCardRow.swift */); path = Saved; sourceTree = "<group>"; };
+		M000000128 /* Settings */ = {isa = PBXGroup; children = (M000000071 /* SettingsView.swift */); path = Settings; sourceTree = "<group>"; };
+		M000000129 /* Components */ = {isa = PBXGroup; children = (M000000073 /* ShareSheet.swift */); path = Components; sourceTree = "<group>"; };
+		M000000121 /* Views */ = {isa = PBXGroup; children = (M000000049 /* RootView.swift */, M000000122, M000000123, M000000124, M000000125, M000000126, M000000127, M000000128, M000000129); path = Views; sourceTree = "<group>"; };
+		M000000130 /* DesignSystem */ = {isa = PBXGroup; children = (M000000075 /* MPButtonStyle.swift */, M000000077 /* MPCardStyle.swift */, M000000079 /* MPTypography.swift */, M000000081 /* Haptics.swift */); path = DesignSystem; sourceTree = "<group>"; };
+		M000000131G /* Utilities */ = {isa = PBXGroup; children = (M000000083 /* Logger.swift */, M000000085 /* DateFormatting.swift */, M000000087 /* ErrorState.swift */, M000000089 /* SampleData.swift */); path = Utilities; sourceTree = "<group>"; };
+		M000000132 /* Resources */ = {isa = PBXGroup; children = (M000000101 /* PrivacyInfo.xcprivacy */); path = Resources; sourceTree = "<group>"; };
+		M000000133 /* App */ = {isa = PBXGroup; children = (M000000001 /* MedsPlainApp.swift */, M000000003 /* AppEnvironment.swift */, M000000005 /* AppRouter.swift */); path = App; sourceTree = "<group>"; };
+		M000000109 /* MedsPlain */ = {isa = PBXGroup; children = (M000000133, M000000113, M000000114, M000000120, M000000121, M000000130, M000000131G, M000000132, M000000099 /* Assets.xcassets */); path = MedsPlain; sourceTree = "<group>"; };
+		M000000112 /* MedsPlainTests */ = {isa = PBXGroup; children = (M000000091 /* PromptBuilderTests.swift */, M000000093 /* MedicationAnalysisTests.swift */, M000000095 /* AnalysisViewModelTests.swift */, M000000097 /* SettingsServiceTests.swift */); path = MedsPlainTests; sourceTree = "<group>"; };
+		M000000110 /* Products */ = {isa = PBXGroup; children = (M000000105 /* MedsPlain.app */, M000000106 /* MedsPlainTests.xctest */); sourceTree = "<group>"; };
+		M000000111 /* Frameworks */ = {isa = PBXGroup; children = (M000000103 /* FoundationModels.framework */); sourceTree = "<group>"; };
+		M000000108 /* Main */ = {isa = PBXGroup; children = (M000000109, M000000112, M000000110, M000000111); sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		M000000131 /* MedsPlain */ = {isa = PBXNativeTarget; buildConfigurationList = M000000138; buildPhases = (M000000133B, M000000136, M000000135); buildRules = (); dependencies = (); name = MedsPlain; productName = MedsPlain; productReference = M000000105; productType = "com.apple.product-type.application"; };
+		M000000134 /* MedsPlainTests */ = {isa = PBXNativeTarget; buildConfigurationList = M000000139; buildPhases = (M000000134B); buildRules = (); dependencies = (M000000147); name = MedsPlainTests; productName = MedsPlainTests; productReference = M000000106; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		M000000107 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2600; LastUpgradeCheck = 2600; TargetAttributes = {M000000131 = {CreatedOnToolsVersion = 26.0;}; M000000134 = {CreatedOnToolsVersion = 26.0; TestTargetID = M000000131;};};}; buildConfigurationList = M000000137; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = M000000108; productRefGroup = M000000110; projectDirPath = ""; projectRoot = ""; targets = (M000000131, M000000134); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		M000000135 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (M000000100 /* Assets.xcassets in Resources */, M000000102 /* PrivacyInfo.xcprivacy in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		M000000133B /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (M000000002, M000000004, M000000006, M000000008, M000000010, M000000012, M000000014, M000000016, M000000018, M000000020, M000000022, M000000024, M000000026, M000000028, M000000030, M000000032, M000000034, M000000036, M000000038, M000000040, M000000042, M000000044, M000000046, M000000048, M000000050, M000000052, M000000151, M000000054, M000000056, M000000058, M000000060, M000000062, M000000064, M000000066, M000000068, M000000070, M000000072, M000000074, M000000076, M000000078, M000000080, M000000082, M000000084, M000000086, M000000088, M000000090); runOnlyForDeploymentPostprocessing = 0; };
+		M000000134B /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (M000000092, M000000094, M000000096, M000000098); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		M000000147 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = M000000131; targetProxy = M000000146; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		M000000140 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_DYNAMIC_NO_PIC = NO; GCC_OPTIMIZATION_LEVEL = 0; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)"); IPHONEOS_DEPLOYMENT_TARGET = 26.0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug; };
+		M000000141 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; IPHONEOS_DEPLOYMENT_TARGET = 26.0; MTL_ENABLE_DEBUG_INFO = NO; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES;}; name = Release; };
+		M000000142 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = MedsPlain; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness"; INFOPLIST_KEY_NSCameraUsageDescription = "MedsPlain uses the camera to photograph medicine dosage labels for on-device analysis."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MedsPlain can import medicine label photos from your library for on-device analysis."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.medsplain.app; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1;}; name = Debug; };
+		M000000143 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = MedsPlain; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness"; INFOPLIST_KEY_NSCameraUsageDescription = "MedsPlain uses the camera to photograph medicine dosage labels for on-device analysis."; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "MedsPlain can import medicine label photos from your library for on-device analysis."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.medsplain.app; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1;}; name = Release; };
+		M000000144 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.medsplain.app.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MedsPlain.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MedsPlain";}; name = Debug; };
+		M000000145 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 26.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.medsplain.app.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MedsPlain.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MedsPlain";}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		M000000137 = {isa = XCConfigurationList; buildConfigurations = (M000000140, M000000141); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		M000000138 = {isa = XCConfigurationList; buildConfigurations = (M000000142, M000000143); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		M000000139 = {isa = XCConfigurationList; buildConfigurations = (M000000144, M000000145); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = M000000107;
+}
