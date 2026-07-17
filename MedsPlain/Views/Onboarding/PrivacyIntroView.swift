@@ -9,7 +9,7 @@ struct PrivacyIntroView: View {
                 VStack(alignment: .leading, spacing: 20) {
                     Image(systemName: "pills.circle.fill")
                         .font(.system(size: 56))
-                        .foregroundStyle(.accent)
+                        .foregroundStyle(Color.accentColor)
                         .frame(maxWidth: .infinity)
                         .accessibilityHidden(true)
 

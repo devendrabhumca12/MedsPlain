@@ -35,11 +35,12 @@ MedsPlain reads the label so you don't have to squint.
 
 > Screenshots will be added here once the app is running on Apple Intelligence hardware.
 
-| Welcome & Privacy | Scan | OCR Review | Result Card | Saved Cards | Settings |
+| Home | Tutorial — Scan | Tutorial — Review | Tutorial — Result | Tutorial — Share | Saved Cards |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| *(coming soon)* | *(coming soon)* | *(coming soon)* | *(coming soon)* | *(coming soon)* | *(coming soon)* |
+| ![Home](screenshots/01-home.png) | ![Scan](screenshots/02-tutorial-scan.png) | ![Review](screenshots/03-tutorial-review.png) | ![Result](screenshots/04-tutorial-result.png) | ![Share](screenshots/05-tutorial-share.png) | ![Saved](screenshots/06-saved.png) |
+| Scan or import a label | Step 1 of 4 | Step 2 of 4 | Step 3 of 4 | Step 4 of 4 | Locally saved cards |
 
-*Capture on an iPhone running iOS 26+ with Apple Intelligence enabled. See [`screenshots/`](screenshots/) for filename conventions.*
+*Captured on iPhone 17 Pro Max · iOS 26.4 · Apple Intelligence enabled*
 
 ---
 

@@ -74,7 +74,7 @@ struct TutorialView: View {
             VStack(alignment: .leading, spacing: 20) {
                 Image(systemName: step.systemImage)
                     .font(.system(size: 56))
-                    .foregroundStyle(.accent)
+                    .foregroundStyle(Color.accentColor)
                     .frame(maxWidth: .infinity)
                     .padding(.top, 12)
                     .accessibilityHidden(true)

@@ -5,7 +5,7 @@ protocol SettingsService: Sendable {
     func save(_ settings: AppSettings)
 }
 
-struct UserDefaultsSettingsService: SettingsService {
+struct UserDefaultsSettingsService: SettingsService, @unchecked Sendable {
     private let defaults: UserDefaults
     private let key = "medsplain.app.settings"
 

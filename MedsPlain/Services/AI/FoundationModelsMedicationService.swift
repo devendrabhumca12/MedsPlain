@@ -134,10 +134,6 @@ final class FoundationModelsMedicationService: MedicationAIService, @unchecked S
 @available(iOS 26.0, *)
 final class ModelAvailabilityService: ModelAvailabilityServiceProtocol, @unchecked Sendable {
     func currentState() -> ModelAvailabilityState {
-        guard #available(iOS 26.0, *) else {
-            return .unavailable(reason: "MedsPlain requires iOS 26 or later.")
-        }
-
         #if canImport(FoundationModels)
         switch SystemLanguageModel.default.availability {
         case .available:
